@@ -17,8 +17,7 @@
         <a href="{{ route('dashboard') }}" class="sidebar-brand">
             <div class="brand-logo"><i class="bi bi-heart-pulse-fill"></i></div>
             <div>
-                <div class="brand-title">SI UKS</div>
-                <div class="brand-subtitle">Unit Kesehatan Sekolah</div>
+               <div class="fw-bold lh-sm">MediSkatel</div>
             </div>
         </a>
 
@@ -68,7 +67,7 @@
                 </button>
                 <div>
                     <h1 class="topbar-title">@yield('page-title', 'Sistem Informasi UKS')</h1>
-                    <p class="topbar-subtitle">Unit Kesehatan Sekolah • SMK Telkom</p>
+                    <p class="topbar-subtitle">Unit Kesehatan Sekolah • SMK Telkom Banjarbaru</p>
                 </div>
             </div>
 

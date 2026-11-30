@@ -19,5 +19,5 @@ Aplikasi web berbasis **Laravel 12** dan **MySQL** untuk mengelola data kunjunga
 ## Cara Instalasi
 1. Clone repository ini:
    ```bash
-   git clone [https://github.com/USERNAME_ANDA/uks-pplg.git](https://github.com/USERNAME_ANDA/uks-pplg.git)
+   git clone https://github.com/Crystian-bit/uks_pplg.git
    cd uks-pplg
